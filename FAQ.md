@@ -25,16 +25,16 @@ O jogo e o mestre foram projetados para rodar localmente após a instalação do
 Não. Esta página reúne documentação pública. O código próprio é privado.
 
 ### Já posso baixar?
-Ainda não. Acompanhe a [página de versões](https://github.com/Derikys2/Cozy-RPG-Releases/releases). O instalador depende da revisão de redistribuição.
+Sim. A [Alpha 0.6.6](https://github.com/Derikys2/Cozy-RPG-Releases/releases/tag/v0.6.6) está disponível para testes externos. Veja o [guia de instalação](docs/guides/instalacao.md).
 
 ### Qual é o tamanho?
-O instalador de teste ocupa cerca de 29 MB. Reserve 100 MB para o jogo e espaço adicional para campanhas. O Ollama e o modelo somam cerca de 6,5 GB na máquina de referência.
+O instalador de teste ocupa 23,20 MB. Reserve 100 MB para o jogo e espaço adicional para campanhas. O Ollama e o modelo somam cerca de 6,5 GB na máquina de referência.
 
 ### Qual computador preciso ter?
 Consulte os [requisitos provisórios](SYSTEM_REQUIREMENTS.md). Ainda não há configuração mínima comprovada.
 
 ### Vou precisar instalar Python manualmente?
-O pacote de teste inclui o Python e as bibliotecas. A equipe ainda precisa validar computadores sem ferramentas de desenvolvimento.
+O pacote de teste inclui o Python e as bibliotecas. O Visual C++ x64 é um pré-requisito externo. A equipe ainda precisa validar computadores sem ferramentas de desenvolvimento.
 
 ### Como receberei atualizações?
 Acompanhe o histórico aqui. O formato de distribuição e o processo de atualização ainda estão em avaliação.

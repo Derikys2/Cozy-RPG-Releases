@@ -6,7 +6,13 @@
 
 [Versões e downloads](https://github.com/Derikys2/Cozy-RPG-Releases/releases) · [Notas da 0.6.6](docs/versions/v0.6.6.md) · [Enviar feedback](https://github.com/Derikys2/Cozy-RPG-Releases/issues/new/choose)
 
-**O instalador está retido para revisão de redistribuição.** Os arquivos automáticos de código-fonte do GitHub contêm a documentação pública e a marca. Eles não instalam o jogo.
+**[Baixar Cozy RPG Setup 0.6.6 para Windows x64 · 23,20 MB](https://github.com/Derikys2/Cozy-RPG-Releases/releases/download/v0.6.6/Cozy.RPG.Setup.0.6.6.exe)**
+
+[Pré-release e SHA-256](https://github.com/Derikys2/Cozy-RPG-Releases/releases/tag/v0.6.6) · [Como instalar](docs/guides/instalacao.md)
+
+O instalador R2 é experimental e não tem assinatura digital. Mantenha as proteções do Windows ativas. A instalação básica foi testada em um Windows 11 de desenvolvimento. Windows 10 e computadores limpos ainda precisam de validação.
+
+É necessário o [Microsoft Visual C++ v14 x64](https://learn.microsoft.com/pt-br/cpp/windows/latest-supported-vc-redist?view=msvc-170) 14.51.36247 ou posterior. O assistente verifica o runtime. Se faltar, abra a página oficial oferecida, instale o pacote X64 da Microsoft e tente novamente. Não baixe DLLs individuais.
 
 Na praça da Vila de Cedro, você pode perguntar a uma moradora sobre a torre, seguir até lá ou ficar mais um pouco para observar o movimento. Quando uma tentativa exige um teste, é você quem rola os dados.
 

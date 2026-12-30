@@ -4,7 +4,7 @@ Planejamento provisório. A ordem e o escopo podem mudar. Não há datas anuncia
 
 ## 0.6.6 — Distribuição independente
 
-Concluir a revisão de redistribuição, liberar o instalador para testes externos e validar Windows limpo, compatibilidade e desempenho em diferentes configurações.
+Avaliar o retorno dos testes externos, validar sistemas limpos e comparar desempenho em diferentes configurações.
 
 ## 0.7 — Mundo vivo, mapas e exploração
 

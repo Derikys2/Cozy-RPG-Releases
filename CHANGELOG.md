@@ -4,7 +4,7 @@ As edições anteriores à 0.6.5 foram reconstruídas a partir de registros do p
 
 ## [0.6.6 — Distribuição independente](docs/versions/v0.6.6.md)
 
-A Alpha experimental ganhou um instalador de teste, assistente de IA opcional e armazenamento separado para campanhas. Sem download público.
+A Alpha experimental ganhou um instalador de teste, assistente de IA opcional e armazenamento separado para campanhas. A compilação R2 está disponível para testes externos. Usa o runtime Microsoft do sistema, dispensa a arte legada e inclui os avisos de terceiros revisados.
 
 ## [0.6.5 — Launcher, identidade visual e estabilidade](docs/versions/v0.6.5.md)
 
