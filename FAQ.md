@@ -16,7 +16,7 @@ Sim. O mestre pode usar IA para diálogos e narração. Há também um modo simu
 Sim. A configuração de referência usa Ollama e Qwen3:4b no computador do jogador.
 
 ### Preciso pagar por uma API?
-Não. O fluxo atual usa recursos locais.
+Não. O jogo não exige conta, assinatura paga ou API paga. O GitHub exige login para abrir uma Issue.
 
 ### Será possível jogar offline?
 O jogo e o mestre foram projetados para rodar localmente após a instalação dos componentes. A instalação inicial pode exigir internet. A distribuição offline ainda precisa ser testada.
@@ -25,16 +25,16 @@ O jogo e o mestre foram projetados para rodar localmente após a instalação do
 Não. Esta página reúne documentação pública. O código próprio é privado.
 
 ### Já posso baixar?
-Ainda não. A 0.6.5 é uma Alpha interna. A primeira distribuição independente está planejada para a 0.6.6.
+Ainda não. Acompanhe a [página de versões](https://github.com/Derikys2/Cozy-RPG-Releases/releases). O instalador depende da revisão de redistribuição.
 
 ### Qual é o tamanho?
-A pasta de desenvolvimento medida antes da organização do Git ocupava cerca de 45 MB, sem o ambiente externo de IA. O modelo sozinho ocupa cerca de 2,50 GB. O tamanho final do jogo ainda depende do empacotamento.
+O instalador de teste ocupa cerca de 29 MB. Reserve 100 MB para o jogo e espaço adicional para campanhas. O Ollama e o modelo somam cerca de 6,5 GB na máquina de referência.
 
 ### Qual computador preciso ter?
 Consulte os [requisitos provisórios](SYSTEM_REQUIREMENTS.md). Ainda não há configuração mínima comprovada.
 
 ### Vou precisar instalar Python manualmente?
-Hoje a equipe usa Python local. Integrá-lo ao instalador é uma meta da 0.6.6.
+O pacote de teste inclui o Python e as bibliotecas. A equipe ainda precisa validar computadores sem ferramentas de desenvolvimento.
 
 ### Como receberei atualizações?
 Acompanhe o histórico aqui. O formato de distribuição e o processo de atualização ainda estão em avaliação.

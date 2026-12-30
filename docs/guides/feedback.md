@@ -1,3 +1,7 @@
-# Como enviar feedback
+# Enviar feedback
 
-Confira as [limitações conhecidas](../../KNOWN_ISSUES.md) e pesquise em Issues. Escolha **New issue** e o modelo de bug ou sugestão. Use um exemplo fictício e informe se o problema se repete em uma campanha nova. Remova nomes, abas, notificações e caminhos pessoais das imagens. Nunca anexe salvamentos ou credenciais. Para vulnerabilidades, leia [Segurança](../../SECURITY.md).
+Consulte os [problemas conhecidos](../../KNOWN_ISSUES.md) e pesquise [relatos anteriores](https://github.com/Derikys2/Cozy-RPG-Releases/issues). [Escolha uma categoria](https://github.com/Derikys2/Cozy-RPG-Releases/issues/new/choose) para relatar um bug, dificuldade de instalação, desempenho, comportamento da IA, problema visual ou sugestão.
+
+Descreva o que tentou fazer e o que aconteceu. Se quiser, informe versão do Windows, processador, placa de vídeo, RAM e modalidade de instalação. Para lentidão, diferencie a primeira resposta das seguintes. Para interface, indique resolução e escala.
+
+As Issues são públicas. Revise imagens e trechos de logs antes de anexar. Retire nomes, caminhos, identificadores, endereços, conversas, chaves e dados pessoais. Nunca anexe banco, salvamento, instalador ou log completo. Para vulnerabilidades, leia [Segurança](../../SECURITY.md). Não há telemetria automática de feedback.

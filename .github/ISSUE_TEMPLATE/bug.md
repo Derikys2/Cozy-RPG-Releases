@@ -1,21 +1,22 @@
 ---
-name: Relatar um bug
-about: Descreva um problema que conseguiu observar
+name: "Relatar um bug"
+about: "Que ação levou ao erro?"
 title: "[Bug] "
 ---
 
-Não publique senhas, tokens, dados pessoais, bancos ou salvamentos. Para vulnerabilidades, consulte SECURITY.md.
+Este relato é público. Preencha apenas o que desejar. Para vulnerabilidades, consulte SECURITY.md.
 
-- Versão do jogo
-- Sistema operacional e navegador
-- Hardware relevante, como CPU, RAM, GPU e VRAM
+## O que aconteceu?
+Que ação levou ao erro?
 
-## Descrição e contexto
+## Etapas para reproduzir e resultado esperado
 
-## Passos para reproduzir
+## Ambiente opcional
 
-## O que deveria acontecer
+- Versão do jogo e modalidade de instalação
+- Versão do Windows e navegador
+- Processador, placa de vídeo e memória RAM
 
-## O que aconteceu
+## Evidências opcionais
 
-## Capturas opcionais sem dados privados
+Capturas de tela e trechos relevantes de logs, após remover nomes, caminhos pessoais, conversas, tokens e dados sensíveis. Não envie logs completos, bancos ou salvamentos.

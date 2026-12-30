@@ -2,7 +2,11 @@
 
 # Cozy RPG
 
-**Edeon · Versão 0.6.5 · Alpha interna em desenvolvimento**
+**Edeon · Alpha experimental 0.6.6 · Windows x64**
+
+[Versões e downloads](https://github.com/Derikys2/Cozy-RPG-Releases/releases) · [Notas da 0.6.6](docs/versions/v0.6.6.md) · [Enviar feedback](https://github.com/Derikys2/Cozy-RPG-Releases/issues/new/choose)
+
+**O instalador está retido para revisão de redistribuição.** Os arquivos automáticos de código-fonte do GitHub contêm a documentação pública e a marca. Eles não instalam o jogo.
 
 Na praça da Vila de Cedro, você pode perguntar a uma moradora sobre a torre, seguir até lá ou ficar mais um pouco para observar o movimento. Quando uma tentativa exige um teste, é você quem rola os dados.
 
@@ -16,7 +20,7 @@ Povos, culturas e tradições dão a cada região de Edeon uma história própri
 
 A proposta é que você construa sua trajetória sem precisar assumir o papel de herói predestinado. Futuramente, um personagem poderá dedicar sua vida à aventura, aos estudos, à pesquisa, ao artesanato ou à exploração.
 
-## O que já funciona na Alpha interna
+## O que já funciona na Alpha
 
 - Crie um personagem, escolha seus atributos e organize inventário e equipamentos.
 - Inicie campanhas independentes, cada uma com sua linha do tempo, e retome, renomeie ou exclua salvamentos.
@@ -30,7 +34,7 @@ Mapas de diferentes escalas, descoberta de regiões, interiores, masmorras, simu
 
 ## Disponibilidade
 
-**Ainda não há download ou instalador público.** O launcher Windows da [0.6.5](docs/versions/v0.6.5.md) depende do ambiente local de desenvolvimento. A primeira distribuição independente está planejada para a 0.6.6, sujeita a testes e aprovação.
+A instalação básica inclui um mestre simulado e dispensa downloads de IA. O mestre generativo é opcional e roda no computador. Para jogar, não são necessárias contas ou assinaturas pagas. Consulte o [guia de instalação](docs/guides/instalacao.md) e os [testes externos](docs/guides/alpha.md).
 
 Acompanhe este repositório para novidades. Antes de abrir uma Issue, leia [como enviar feedback](docs/guides/feedback.md) e as [orientações de segurança](SECURITY.md).
 

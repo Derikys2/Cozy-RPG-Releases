@@ -4,7 +4,7 @@ Planejamento provisório. A ordem e o escopo podem mudar. Não há datas anuncia
 
 ## 0.6.6 — Distribuição independente
 
-Preparar instalador Windows com Python integrado, dependências automatizadas e configuração do Ollama. Solicitar autorização antes de instalar o modelo. Testar em Windows sem ambiente de desenvolvimento e preparar a primeira Alpha fechada.
+Concluir a revisão de redistribuição, liberar o instalador para testes externos e validar Windows limpo, compatibilidade e desempenho em diferentes configurações.
 
 ## 0.7 — Mundo vivo, mapas e exploração
 
