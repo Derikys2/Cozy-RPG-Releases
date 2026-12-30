@@ -1,0 +1,37 @@
+<p align="center"><img src="assets/branding/cozy_rpg_icon.png" alt="Cozy RPG · Edeon" width="220"></p>
+
+# Cozy RPG
+
+**Edeon · Versão 0.6.5 · Alpha interna em desenvolvimento**
+
+Na praça da Vila de Cedro, você pode perguntar a uma moradora sobre a torre, seguir até lá ou ficar mais um pouco para observar o movimento. Quando uma tentativa exige um teste, é você quem rola os dados.
+
+Cozy RPG é um RPG de fantasia para um jogador. Combina exploração em pixel art, criação de personagens e escolhas em linguagem livre com mecânicas de RPG de mesa. O mestre pode usar inteligência artificial local para narrar a cena e interpretar os moradores.
+
+[Histórico](CHANGELOG.md) · [Planos](ROADMAP.md) · [Perguntas frequentes](FAQ.md) · [Requisitos](SYSTEM_REQUIREMENTS.md) · [Limitações](KNOWN_ISSUES.md)
+
+## Conheça Edeon
+
+Povos, culturas e tradições dão a cada região de Edeon uma história própria. A energia conhecida como Eder está ligada a fenômenos místicos. O que há de verdade nos relatos que circulam pelo vale? Essa descoberta cabe a quem percorre seus caminhos.
+
+A proposta é que você construa sua trajetória sem precisar assumir o papel de herói predestinado. Futuramente, um personagem poderá dedicar sua vida à aventura, aos estudos, à pesquisa, ao artesanato ou à exploração.
+
+## O que já funciona na Alpha interna
+
+- Crie um personagem, escolha seus atributos e organize inventário e equipamentos.
+- Inicie campanhas independentes, cada uma com sua linha do tempo, e retome, renomeie ou exclua salvamentos.
+- Explore três destinos no Vale do Cedro. Deslocamentos e outras ações fazem o calendário avançar.
+- Converse com moradores, procure materiais e descreva ações em sequência. Confira uma etapa antes de prosseguir.
+- Faça testes de habilidade com dados tridimensionais e acompanhe consequências como o tempo gasto e a experiência obtida em desafios.
+
+## O que vem depois
+
+Mapas de diferentes escalas, descoberta de regiões, interiores, masmorras, simulação independente, astronomia, clima dinâmico e acontecimentos persistentes fazem parte do planejamento. Combate, companheiros, profissões, pesquisa, bestiário, mortalidade e legado também estão previstos. A progressão individual completa ainda está em desenvolvimento.
+
+## Disponibilidade
+
+**Ainda não há download ou instalador público.** O launcher Windows da [0.6.5](docs/versions/v0.6.5.md) depende do ambiente local de desenvolvimento. A primeira distribuição independente está planejada para a 0.6.6, sujeita a testes e aprovação.
+
+Acompanhe este repositório para novidades. Antes de abrir uma Issue, leia [como enviar feedback](docs/guides/feedback.md) e as [orientações de segurança](SECURITY.md).
+
+O código próprio permanece fechado. A publicação da documentação e da marca não autoriza a redistribuição do código.
