@@ -25,7 +25,7 @@ O jogo e o mestre foram projetados para rodar localmente após a instalação do
 Não. Esta página reúne documentação pública. O código próprio é privado.
 
 ### Já posso baixar?
-Sim. A [Alpha 0.6.6](https://github.com/Derikys2/Cozy-RPG-Releases/releases/tag/v0.6.6) está disponível para testes externos. Veja o [guia de instalação](docs/guides/instalacao.md).
+Sim. A [Alpha 0.6.7](https://github.com/Derikys2/Cozy-RPG-Releases/releases/tag/v0.6.7) está disponível para testes externos. Veja o [guia de instalação](docs/guides/instalacao.md).
 
 ### Qual é o tamanho?
 O instalador de teste ocupa 23,20 MB. Reserve 100 MB para o jogo e espaço adicional para campanhas. O Ollama e o modelo somam cerca de 6,5 GB na máquina de referência.

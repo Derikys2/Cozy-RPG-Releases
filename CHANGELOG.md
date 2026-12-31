@@ -2,6 +2,13 @@
 
 As edições anteriores à 0.6.5 foram reconstruídas a partir de registros do projeto. Não há datas de lançamento confirmadas.
 
+## [0.6.7 — Estabilidade e experiência do jogador](docs/versions/v0.6.7.md)
+
+- O assistente verifica o serviço, o carregamento do modelo e a primeira resposta separadamente. Reaproveita componentes existentes e permite tentar novamente.
+- O jogador pode manter as preferências ou escolher o mestre local ou simulado.
+- Os moradores reagem a mais intenções sociais. Quando uma fala é rejeitada, o diagnóstico registra tentativas, motivo e origem da resposta.
+- A remoção permite preservar campanhas, configurações e backups. O banco mantém o formato da 0.6.6.
+
 ## [0.6.6 — Distribuição independente](docs/versions/v0.6.6.md)
 
 A Alpha experimental ganhou um instalador de teste, assistente de IA opcional e armazenamento separado para campanhas. A compilação R2 está disponível para testes externos. Usa o runtime Microsoft do sistema, dispensa a arte legada e inclui os avisos de terceiros revisados.

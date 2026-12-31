@@ -2,15 +2,15 @@
 
 # Cozy RPG
 
-**Edeon · Alpha experimental 0.6.6 · Windows x64**
+**Edeon · Alpha experimental 0.6.7 · Windows x64**
 
-[Versões e downloads](https://github.com/Derikys2/Cozy-RPG-Releases/releases) · [Notas da 0.6.6](docs/versions/v0.6.6.md) · [Enviar feedback](https://github.com/Derikys2/Cozy-RPG-Releases/issues/new/choose)
+[Versões e downloads](https://github.com/Derikys2/Cozy-RPG-Releases/releases) · [Notas da 0.6.7](docs/versions/v0.6.7.md) · [Enviar feedback](https://github.com/Derikys2/Cozy-RPG-Releases/issues/new/choose)
 
-**[Baixar Cozy RPG Setup 0.6.6 para Windows x64 · 23,20 MB](https://github.com/Derikys2/Cozy-RPG-Releases/releases/download/v0.6.6/Cozy.RPG.Setup.0.6.6.exe)**
+**[Baixar Cozy RPG Setup 0.6.7 para Windows x64 · 26,55 MB](https://github.com/Derikys2/Cozy-RPG-Releases/releases/download/v0.6.7/Cozy.RPG.Setup.0.6.7.exe)**
 
-[Pré-release e SHA-256](https://github.com/Derikys2/Cozy-RPG-Releases/releases/tag/v0.6.6) · [Como instalar](docs/guides/instalacao.md)
+[Pré-release e SHA-256](https://github.com/Derikys2/Cozy-RPG-Releases/releases/tag/v0.6.7) · [Como instalar](docs/guides/instalacao.md)
 
-O instalador R2 é experimental e não tem assinatura digital. Mantenha as proteções do Windows ativas. A instalação básica foi testada em um Windows 11 de desenvolvimento. Windows 10 e computadores limpos ainda precisam de validação.
+O instalador é experimental e não tem assinatura digital. Mantenha as proteções do Windows ativas. A instalação básica foi testada em um Windows 11 de desenvolvimento. Windows 10 e computadores limpos ainda precisam de validação.
 
 É necessário o [Microsoft Visual C++ v14 x64](https://learn.microsoft.com/pt-br/cpp/windows/latest-supported-vc-redist?view=msvc-170) 14.51.36247 ou posterior. O assistente verifica o runtime. Se faltar, abra a página oficial oferecida, instale o pacote X64 da Microsoft e tente novamente. Não baixe DLLs individuais.
 
@@ -33,6 +33,18 @@ A proposta é que você construa sua trajetória sem precisar assumir o papel de
 - Explore três destinos no Vale do Cedro. Deslocamentos e outras ações fazem o calendário avançar.
 - Converse com moradores, procure materiais e descreva ações em sequência. Confira uma etapa antes de prosseguir.
 - Faça testes de habilidade com dados tridimensionais e acompanhe consequências como o tempo gasto e a experiência obtida em desafios.
+
+## Novidades da 0.6.7
+
+Acompanhe a preparação do mestre local em uma janela com nove etapas. Escolha o provedor após o teste de resposta e consulte o diagnóstico em Configurações. Os moradores reconhecem mais interações sociais. Ao [desinstalar](docs/guides/desinstalacao.md), o jogo oferece preservar seus dados por padrão.
+
+O instalador tem 26.551.686 bytes. Confira o SHA-256 antes de executar.
+
+```text
+245e7b13d16c2d893a0b83c8334ffb7f0b515e7b6b6ac5be6b5ffb7137c786da
+```
+
+[Versão anterior · Alpha 0.6.6 R2](https://github.com/Derikys2/Cozy-RPG-Releases/releases/tag/v0.6.6)
 
 ## O que vem depois
 
